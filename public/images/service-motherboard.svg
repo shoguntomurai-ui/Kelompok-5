@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">
+  <rect width="800" height="500" fill="#f1f5f9"/>
+  <rect x="60" y="50" width="680" height="400" rx="18" fill="#0f172a" stroke="#334155" stroke-width="3"/>
+  <g stroke="#1e293b" stroke-width="2">
+    <line x1="60" y1="150" x2="740" y2="150"/><line x1="60" y1="250" x2="740" y2="250"/><line x1="60" y1="350" x2="740" y2="350"/>
+    <line x1="220" y1="50" x2="220" y2="450"/><line x1="400" y1="50" x2="400" y2="450"/><line x1="580" y1="50" x2="580" y2="450"/>
+  </g>
+  <rect x="290" y="140" width="220" height="220" rx="16" fill="#1e293b" stroke="#64748b" stroke-width="3"/>
+  <rect x="335" y="185" width="130" height="130" rx="8" fill="#090d16" stroke="#38bdf8" stroke-width="2"/>
+  <g stroke="#38bdf8" stroke-width="2.5" opacity="0.8">
+    <line x1="250" y1="180" x2="290" y2="180"/><line x1="250" y1="220" x2="290" y2="220"/><line x1="250" y1="280" x2="290" y2="280"/><line x1="250" y1="320" x2="290" y2="320"/>
+    <line x1="510" y1="180" x2="550" y2="180"/><line x1="510" y1="220" x2="550" y2="220"/><line x1="510" y1="280" x2="550" y2="280"/><line x1="510" y1="320" x2="550" y2="320"/>
+  </g>
+  <text x="100" y="100" fill="#94a3b8" font-family="monospace" font-size="16" letter-spacing="2">CHIP-LEVEL DIAGNOSTICS // 19V RAIL</text>
+  <circle cx="690" cy="95" r="8" fill="#38bdf8"/>
+</svg>
+

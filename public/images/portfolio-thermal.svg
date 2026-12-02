@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">
+  <rect width="800" height="500" fill="#0f172a"/>
+  <rect x="48" y="48" width="704" height="404" rx="14" fill="#1e293b" stroke="#334155" stroke-width="2"/>
+  <rect x="95" y="100" width="275" height="230" rx="12" fill="#090d16" stroke="#ef4444" stroke-width="2"/>
+  <text x="125" y="150" fill="#94a3b8" font-family="monospace" font-size="14">SEBELUM REPASTE</text>
+  <text x="125" y="225" fill="#ef4444" font-family="monospace" font-size="54" font-weight="bold">99°C</text>
+  <text x="125" y="275" fill="#64748b" font-family="monospace" font-size="13">THERMAL THROTTLING</text>
+  <rect x="430" y="100" width="275" height="230" rx="12" fill="#090d16" stroke="#22c55e" stroke-width="2"/>
+  <text x="460" y="150" fill="#94a3b8" font-family="monospace" font-size="14">SESUDAH OVERHAUL</text>
+  <text x="460" y="225" fill="#22c55e" font-family="monospace" font-size="54" font-weight="bold">76°C</text>
+  <text x="460" y="275" fill="#38bdf8" font-family="monospace" font-size="13">OPTIMAL AIRFLOW</text>
+  <text x="95" y="400" fill="#cbd5e1" font-family="monospace" font-size="15" letter-spacing="2">CASE STUDY // COOLING SYSTEM &amp; THERMAL PAD OVERHAUL</text>
+</svg>
+

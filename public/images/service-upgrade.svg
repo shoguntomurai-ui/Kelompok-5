@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">
+  <rect width="800" height="500" fill="#f1f5f9"/>
+  <rect x="90" y="130" width="620" height="240" rx="16" fill="#0f172a" stroke="#475569" stroke-width="3"/>
+  <rect x="135" y="175" width="125" height="150" rx="8" fill="#1e293b" stroke="#38bdf8" stroke-width="2"/>
+  <rect x="290" y="175" width="125" height="150" rx="8" fill="#1e293b" stroke="#38bdf8" stroke-width="2"/>
+  <rect x="445" y="175" width="185" height="150" rx="8" fill="#1e293b" stroke="#64748b" stroke-width="2"/>
+  <circle cx="670" cy="250" r="16" fill="#334155" stroke="#94a3b8" stroke-width="2"/>
+  <text x="135" y="105" fill="#334155" font-family="monospace" font-size="16" font-weight="bold" letter-spacing="2">NVMe PCIe 4.0 &amp; DDR5 DUAL-CHANNEL UPGRADE</text>
+</svg>
+

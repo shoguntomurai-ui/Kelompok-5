@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">
+  <rect width="800" height="500" fill="#f1f5f9"/>
+  <rect x="130" y="70" width="540" height="330" rx="16" fill="#1e293b" stroke="#475569" stroke-width="4"/>
+  <rect x="150" y="90" width="500" height="290" rx="8" fill="#0f172a"/>
+  <path d="M150 320 L320 180 L450 280 L560 160 L650 250 L650 380 L150 380 Z" fill="#1e3a8a" opacity="0.45"/>
+  <circle cx="240" cy="160" r="28" fill="#38bdf8" opacity="0.35"/>
+  <path d="M80 400 L720 400 L680 430 L120 430 Z" fill="#475569"/>
+  <text x="175" y="135" fill="#e2e8f0" font-family="monospace" font-size="15" letter-spacing="2">IPS / OLED DISPLAY CALIBRATION</text>
+</svg>
+

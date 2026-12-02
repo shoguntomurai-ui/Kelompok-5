@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">
+  <rect width="800" height="500" fill="#f1f5f9"/>
+  <rect x="230" y="50" width="340" height="400" rx="18" fill="#0f172a" stroke="#475569" stroke-width="4"/>
+  <rect x="255" y="75" width="290" height="240" rx="10" fill="#1e293b" stroke="#334155" stroke-width="2"/>
+  <circle cx="485" cy="145" r="42" fill="#0f172a" stroke="#38bdf8" stroke-width="2.5"/>
+  <circle cx="485" cy="245" r="42" fill="#0f172a" stroke="#38bdf8" stroke-width="2.5"/>
+  <rect x="275" y="100" width="135" height="115" rx="8" fill="#090d16" stroke="#64748b" stroke-width="2"/>
+  <rect x="255" y="335" width="290" height="85" rx="8" fill="#111827" stroke="#475569" stroke-width="2"/>
+  <text x="275" y="382" fill="#94a3b8" font-family="monospace" font-size="14" letter-spacing="2">WORKSTATION PSU &amp; AIRFLOW</text>
+</svg>
+

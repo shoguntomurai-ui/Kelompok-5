@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">
+  <rect width="800" height="500" fill="#0f172a"/>
+  <rect x="48" y="48" width="704" height="404" rx="14" fill="#1e293b" stroke="#334155" stroke-width="2"/>
+  <rect x="90" y="90" width="360" height="260" rx="10" fill="#090d16" stroke="#475569" stroke-width="2"/>
+  <polyline points="115,240 165,240 185,165 205,285 225,195 250,240 315,240 335,155 355,275 375,215 425,215" fill="none" stroke="#38bdf8" stroke-width="3"/>
+  <rect x="485" y="90" width="220" height="120" rx="10" fill="#090d16" stroke="#334155" stroke-width="2"/>
+  <text x="508" y="135" fill="#94a3b8" font-family="monospace" font-size="13">RAIL VOLTAGE</text>
+  <text x="508" y="175" fill="#22c55e" font-family="monospace" font-size="28" font-weight="bold">19.02 V</text>
+  <rect x="485" y="230" width="220" height="120" rx="10" fill="#090d16" stroke="#334155" stroke-width="2"/>
+  <text x="508" y="275" fill="#94a3b8" font-family="monospace" font-size="13">CHARGING IC</text>
+  <text x="508" y="315" fill="#e2e8f0" font-family="monospace" font-size="22" font-weight="bold">RESTORED</text>
+  <text x="90" y="405" fill="#cbd5e1" font-family="monospace" font-size="15" letter-spacing="2">CASE STUDY // MOTHERBOARD &amp; POWER RAIL RESTORATION</text>
+</svg>
+

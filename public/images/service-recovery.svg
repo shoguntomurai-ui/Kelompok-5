@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">
+  <rect width="800" height="500" fill="#f1f5f9"/>
+  <rect x="180" y="60" width="440" height="380" rx="22" fill="#0f172a" stroke="#475569" stroke-width="3"/>
+  <circle cx="400" cy="225" r="115" fill="#1e293b" stroke="#64748b" stroke-width="3"/>
+  <circle cx="400" cy="225" r="75" fill="none" stroke="#38bdf8" stroke-width="2" stroke-dasharray="14 8"/>
+  <circle cx="400" cy="225" r="32" fill="#0f172a" stroke="#e2e8f0" stroke-width="3"/>
+  <polygon points="400,225 495,310 475,325" fill="#94a3b8"/>
+  <text x="235" y="395" fill="#e2e8f0" font-family="monospace" font-size="15" letter-spacing="2">SECTOR-BY-SECTOR DATA RECOVERY</text>
+</svg>
+
